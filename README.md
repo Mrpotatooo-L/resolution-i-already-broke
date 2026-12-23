@@ -5,5 +5,5 @@
 
 # The Resolution I Already Broke: One Funny Line
 
-A tiny Node 22 program that writes one funny line (126 characters) confessing
+A tiny Node 22 program that writes one funny line (156 characters) confessing
 a New Year's resolution already broken. Run: `node main.ts`
