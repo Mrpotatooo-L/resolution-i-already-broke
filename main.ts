@@ -1,4 +1,4 @@
 // The Resolution I Already Broke: One Funny Line (Node 22): writes one line, at most 160 characters.
 console.log(
-  "My resolution was to quit doomscrolling; at 12:01 a.m. on January 1st I was 40 comments deep into 'why resolutions fail,' researching how not to break mine."
+  "I resolved to keep my phone out of bed; by 12:01 a.m. on January 1st I was under the covers at 1% brightness, Googling 'how to keep your phone out of bed.'"
 );
